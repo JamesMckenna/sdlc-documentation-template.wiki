@@ -15,8 +15,8 @@
         * [General Actors Descriptions](./99_Actor_Descriptions)
         * [Use Case Model Diagram](./99_Use_Case_Model_Diagram)
         * Use Cases
-            *[Use Case:Use Case Name](./1_Use_Case:First_Use_Case)
-            *[Use Case:Use Case Name](./2_Use_Case:Use_Case_n)
+            * [Use Case n](./1_Use_Case:First_Use_Case)
+            * [Use Case n+1](./2_Use_Case:Use_Case_n)
 
 * Supplementary Specification
 <p>[use 999_Supplementary Specification Template]</p>
