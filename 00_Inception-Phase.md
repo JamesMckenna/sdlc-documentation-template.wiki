@@ -7,7 +7,7 @@
 [Vision Statement](./99_Vision_Statement)
 
 ## Glossary
-[Glossary])./99_Glossary)
+[Glossary](./99_Glossary)
 
 ## Software Requirements Specification
 * Use Case Specification
