@@ -12,7 +12,7 @@
 ## Software Requirements Specification
 * Use Case Specification
     * Use Case Model
-        * General Actors Descriptions [use 999_Actor Descriptions Template]
+        * [General Actors Descriptions](./99_Actor_Descriptions)
         * Diagrams of the Use Case Model
             * Use Case Diagram (1 diagram for system)
         * Use Cases
