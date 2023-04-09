@@ -4,7 +4,7 @@
 * Short executive overview (scope and objectives)
 
 
-[Vision Statement](./Vision::Statement)
+[Vision Statement](./Vision_Statement)
 
 ## Glossary
 * Terms and definitions
