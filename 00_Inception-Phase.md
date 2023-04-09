@@ -13,8 +13,7 @@
 * Use Case Specification
     * Use Case Model
         * [General Actors Descriptions](./99_Actor_Descriptions)
-        * Diagrams of the Use Case Model
-            * Use Case Diagram (1 diagram for system)
+        * [Use Case Model Diagram](./99_Use_Case_Model_Diagram)
         * Use Cases
             * Brief Description [for each use case, use 999_Use Case: [Use Case Name] Template]
 
