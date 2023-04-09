@@ -19,3 +19,15 @@
 | Stakeholder | Needs |
 | :---        | :---  |
 | Development Team | The development team needs to standardize the project's documentation |
+
+
+### Proposed Solution
+[What does the proposed solution look like? System features?]
+
+### Actors
+[Who are the actors of the system? What are the goals of each actor?]
+
+| Actor | Goals |
+| :---  | :---  |
+| System | The system needs to call [UseCase]
+
