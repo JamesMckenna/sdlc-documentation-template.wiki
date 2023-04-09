@@ -1,4 +1,4 @@
-<p>NOTE: Delete this p tag and its contents. Rename this page to 1_Use_Case:[Use_Case_Name]. Update the links on the 00_Inception, 00_Elaboration.</p>
+<p>NOTE: Delete this p tag and its contents. Rename this page to 1_Use_Case:[Use_Case_Name]. Update the links on the 00_Inception and 00_Elaboration pages.</p>
 
 ## Flow of Events
 [use essential style writing]
