@@ -19,7 +19,8 @@
             * [Use Case n+1](./2_Use_Case:Use_Case_n)
 
 * Supplementary Specification
-<p>[use 999_Supplementary Specification Template]</p>
+
+[Supplementary Specification](02_Supplementary_Specification)
 
 
 ## Business Model and/or Domain Model
