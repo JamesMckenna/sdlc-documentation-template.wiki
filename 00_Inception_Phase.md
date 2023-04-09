@@ -4,10 +4,10 @@
 * Short executive overview (scope and objectives)
 
 
-[Vision Statement](./99_Vision_Statement)
+[Vision Statement](./02_Vision_Statement)
 
 ## Glossary
-[Glossary](./99_Glossary)
+[Glossary](./02_Glossary)
 
 ## Software Requirements Specification
 * Use Case Specification
