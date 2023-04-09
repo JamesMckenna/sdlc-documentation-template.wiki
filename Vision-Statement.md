@@ -18,4 +18,4 @@
 
 | Stakeholder | Needs |
 | :---        | :---  |
-
+| Development Team | The development team needs to standardize the project's documentation |
