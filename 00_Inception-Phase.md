@@ -2,7 +2,9 @@
 
 ## Vision
 * Short executive overview (scope and objectives)
-* Use the 999_Vision Statement Template
+
+
+[Vision Statement](wiki/999_Vision-Statement-Template)
 
 ## Glossary
 * Terms and definitions
