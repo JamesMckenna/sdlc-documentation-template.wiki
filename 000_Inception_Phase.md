@@ -4,23 +4,23 @@
 * Short executive overview (scope and objectives)
 
 
-[Vision Statement](./02_Vision_Statement)
+[Vision Statement](./01_Vision_Statement)
 
 ## Glossary
-[Glossary](./02_Glossary)
+[Glossary](./01_Glossary)
 
 ## Software Requirements Specification
 * Use Case Specification
     * Use Case Model
-        * [General Actors Descriptions](./99_Actor_Descriptions)
-        * [Use Case Model Diagram](./99_Use_Case_Model_Diagram)
+        * [General Actors Descriptions](./01_Actor_Descriptions)
+        * [Use Case Model Diagram](./01_Use_Case_Model_Diagram)
         * Use Cases
             * [Use Case n](./1_Use_Case:First_Use_Case)
             * [Use Case n+1](./2_Use_Case:Use_Case_n)
 
 * Supplementary Specification
 
-[Supplementary Specification](02_Supplementary_Specification)
+[Supplementary Specification](./01_Supplementary_Specification)
 
 
 ## Business Model and/or Domain Model
