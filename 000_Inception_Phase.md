@@ -18,7 +18,7 @@
         * [Use Case Model Diagram](./01_Use_Case_Model_Diagram)
         * Use Cases
             [//]: # (After creating a new Use Case page, add link here.)
-            <!-- After creating a new Use Case page, add link here. -->
+            <!-- After creating a new Use Case page for the phase, add link here. -->
             * [Use Case n](./1_Use_Case:First_Use_Case)
             * [Use Case n+1](./2_Use_Case:Use_Case_n)
 
