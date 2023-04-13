@@ -1,4 +1,4 @@
-<p>NOTE: Delete this p tag and its contents. Rename this page to 1_Elaboration_Phase_1_Use_Cases. Update the links on the 00_Inception and 00_Elaboration pages.</p>
+<!--- NOTE: Rename this page to 1_Elaboration_Phase_1_Use_Cases. Update the links on the 00_Inception and 00_Elaboration pages. -->
 
 Use_Case:[Use_Case_Name]
 ## Flow of Events
