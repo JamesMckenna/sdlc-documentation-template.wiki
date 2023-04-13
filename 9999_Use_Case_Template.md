@@ -1,6 +1,5 @@
-# Use Case: [Use Case Name]
-## Brief Description
-[The purpose of this use case is to allow …]
+
+Use_Case:[Use_Case_Name]
 ## Flow of Events
 [use essential style writing]
 1. Basic Flow 
@@ -21,3 +20,6 @@
 ## Diagrams
 * System Sequence Diagram (SSD) [based on Primary Scenario]
 * User Interface Prototype(s)
+
+
+***
