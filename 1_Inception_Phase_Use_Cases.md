@@ -1,6 +1,6 @@
 <!--- NOTE: Rename this page to 1_Elaboration_Phase_1_Use_Cases. Update the links on the Inception or Elaboration Phase pages. -->
 
-# Use-Case-Name1
+# Use_Case_Name1
 
 ## Flow of Events
 [use essential style writing]
@@ -26,7 +26,7 @@
 
 ***
 
-# Use-Case-Name2
+# Use_Case_Name2
 
 ## Flow of Events
 [use essential style writing]
