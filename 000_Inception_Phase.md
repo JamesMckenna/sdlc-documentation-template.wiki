@@ -18,8 +18,8 @@
         * [Use Case Model Diagram](./01_Use_Case_Model_Diagram)
         * Use Cases
             <!-- After creating a new Use Case page for the phase, add link here. -->
-            * [Use Case Name 1](./1_Inception_Phase_Use_Cases#Use Case Name1)
-            * [Use Case Name 2](./1_Inception_Phase_Use_Cases#Use Case Name2)
+            * [Use Case Name 1](./1_Inception_Phase_Use_Cases#Use%20Case%20Name1)
+            * [Use Case Name 2](./1_Inception_Phase_Use_Cases#Use%20Case%20Name2)
 
 * Supplementary Specification
 
