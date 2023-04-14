@@ -26,7 +26,7 @@
 
 ***
 
-# Use_case_Name2
+# Use_Case_Name2
 
 ## Flow of Events
 [use essential style writing]
