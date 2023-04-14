@@ -2,6 +2,8 @@
 
 <h1 id="Use_Case_Name_1">Use_Case:[Use_Case_Name]</h1>
 
+# Use_Case_Name1
+
 ## Flow of Events
 [use essential style writing]
 1. Basic Flow 
@@ -27,6 +29,8 @@
 ***
 
 <h1 id="Use_Case_Name_2">Use_Case:[Use_Case_Name]</h1>
+
+# Use_Case_Name2
 
 ## Flow of Events
 [use essential style writing]
