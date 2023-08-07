@@ -1,5 +1,10 @@
 
-# Use_Case:[Use_Case_Name]
+# Use Case:
+<p>[Use Case Name]</p>
+
+## Brief Description
+<p>Brief description here</p>
+
 ## Flow of Events
 [use essential style writing]
 1. Basic Flow 
@@ -13,13 +18,16 @@
 ## Special Requirements
 
 ## Preconditions
+<p>Preconditions here</p>
 
 ## Postconditions
- [state change?]
+ <p>Post conditions here [state change?]</p>
 
 ## Diagrams
 * System Sequence Diagram (SSD) [based on Primary Scenario]
-* User Interface Prototype(s)
+    <p>[link diagram here from image directory]</p>
 
+* User Interface Prototype(s)
+    <p>[link diagram here from image directory]</p>
 
 ***
