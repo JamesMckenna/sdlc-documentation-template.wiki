@@ -19,7 +19,7 @@
         * Use Cases
             <!-- After creating a new Use Case page for the phase, add link here. -->
             * [Use Case Name 1](./1_Inception_Phase_Use_Cases#use_case_name1)
-            * [Use Case Name 2](./1_Inception_Phase_Use_Cases#use_case_name2)
+            * [Use Case Name 2](./1_Inception_Phase_Use_Cases#use-case-name2)
 
 * Supplementary Specification
 
