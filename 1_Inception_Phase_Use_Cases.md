@@ -25,7 +25,7 @@
 
 
 ***
-[//]: # [Use Case Name2]
+
 # Use Case Name2
 
 ## Flow of Events
