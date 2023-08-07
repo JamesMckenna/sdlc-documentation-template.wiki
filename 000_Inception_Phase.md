@@ -20,7 +20,6 @@
             <!-- After creating a new Use Case page for the phase, add link here. -->
             * [Use Case Name 1](./1_Inception_Phase_Use_Cases#Use_Case_Name1)
             * [Use Case Name 2](./1_Inception_Phase_Use_Cases#Use_Case_Name2)
-            * <a href="./1_Inception_Phase_Use_Cases#use-case-name-1">Use Case Name 2</a>
 
 * Supplementary Specification
 
